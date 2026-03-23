@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#ababab",
+              "secondary-fixed": "#c6c6c6",
+              "primary": "#ffffff",
+              "on-secondary-fixed-variant": "#3b3b3b",
+              "tertiary-fixed": "#5e5e5e",
+              "primary-container": "#d4d4d4",
+              "on-secondary": "#1b1b1b",
+              "inverse-on-surface": "#303030",
+              "background": "#131313",
+              "surface-container-lowest": "#0e0e0e",
+              "surface-dim": "#131313",
+              "on-primary-fixed": "#ffffff",
+              "outline": "#919191",
+              "on-primary-container": "#000000",
+              "on-background": "#e2e2e2",
+              "surface-variant": "#353535",
+              "on-primary": "#1b1b1b",
+              "primary-fixed-dim": "#474747",
+              "surface-bright": "#393939",
+              "surface-container-low": "#1b1b1b",
+              "secondary": "#c6c6c6",
+              "primary-fixed": "#5e5e5e",
+              "on-surface": "#e2e2e2",
+              "on-tertiary": "#1b1b1b",
+              "on-secondary-container": "#e2e2e2",
+              "inverse-surface": "#e2e2e2",
+              "secondary-container": "#474747",
+              "surface-container-highest": "#353535",
+              "error-container": "#93000a",
+              "surface-container-high": "#2a2a2a",
+              "surface-container": "#1f1f1f",
+              "error": "#ffb4ab",
+              "tertiary-fixed-dim": "#474747",
+              "on-tertiary-fixed-variant": "#e2e2e2",
+              "on-primary-fixed-variant": "#e2e2e2",
+              "outline-variant": "#474747",
+              "on-secondary-fixed": "#1b1b1b",
+              "surface-tint": "#c6c6c6",
+              "tertiary-container": "#919191",
+              "on-surface-variant": "#c6c6c6",
+              "on-error": "#690005",
+              "on-error-container": "#ffdad6",
+              "on-tertiary-fixed": "#ffffff",
+              "on-tertiary-container": "#000000",
+              "tertiary": "#e2e2e2",
+              "inverse-primary": "#5e5e5e",
+              "surface": "#131313"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+      }
+      .flicker-hover:hover {
+        animation: flicker 0.05s infinite;
+      }
+      @keyframes flicker {
+        0% { opacity: 1; }
+        50% { opacity: 0.8; }
+        100% { opacity: 1; }
+      }
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: #131313; }
+      ::-webkit-scrollbar-thumb { background: #393939; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar TRANSPARENTE -->
+<header class="fixed top-0 w-full z-50 bg-gradient-to-b from-black/60 via-black/20 to-transparent backdrop-blur-sm flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<img alt="AYNI LOGO" class="h-8 w-auto brightness-200 drop-shadow-lg" data-alt="AYNI production company minimalist logo" src="AYNI STUDIOS BLANCO.png"/>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="font-headline tracking-[-2%] uppercase font-bold text-sm text-white hover:opacity-70 transition-opacity drop-shadow-md" href="#">Inicio</a>
+<a class="font-headline tracking-[-2%] uppercase font-bold text-sm text-white/80 hover:text-white transition-opacity drop-shadow-md" href="#">Proyectos</a>
+<a class="font-headline tracking-[-2%] uppercase font-bold text-sm text-white/80 hover:text-white transition-opacity drop-shadow-md" href="#">Talentos</a>
+<a class="font-headline tracking-[-2%] uppercase font-bold text-sm text-white/80 hover:text-white transition-opacity drop-shadow-md" href="#">Contacto</a>
+</nav>
+<button class="material-symbols-outlined text-white text-2xl drop-shadow-md" data-icon="menu">menu</button>
+</div>
+</header>
+<main class="pt-0">
+<!-- Hero Section: VIDEO BACKGROUND COLOR -->
+<section class="relative h-[795px] w-full flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<!-- Video Background (COLOR) -->
+<video autoplay class="w-full h-full object-cover" loop muted playsinline poster="https://images.pexels.com/photos/3062591/pexels-photo-3062591.jpeg">
+<source src="spot coca cola-Grupo 1.mp4" type="video/mp4"/>
+</video>
+<!-- Overlays oscuros para legibilidad -->
+<div class="absolute inset-0 bg-black/60"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent"></div>
+</div>
+<div class="relative z-10 px-6 pb-24 md:px-16 w-full">
+<h1 class="font-headline text-[15vw] md:text-[12vw] font-black tracking-[-0.05em] leading-none text-white uppercase drop-shadow-2xl">
+                    CINE
+                </h1>
+<div class="mt-8 flex flex-col md:flex-row md:items-center justify-between gap-6 border-t border-white/20 pt-8">
+<p class="max-w-md font-body text-lg text-white/90 leading-relaxed drop-shadow-lg">
+                        Una colección de obras narrativas que exploran la tensión entre la luz y la sombra. Curadas para el escenario global.
+                    </p>
+<div class="flex items-center gap-4">
+<span class="font-label text-xs tracking-[0.2rem] uppercase text-white/70">EST. 2024</span>
+<div class="h-[1px] w-12 bg-white/50"></div>
+<span class="font-label text-xs tracking-[0.2rem] uppercase text-white">ÚLTIMOS TRABAJOS</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Marquee Section -->
+<section class="py-12 bg-surface-container-low overflow-hidden whitespace-nowrap border-y border-white/5">
+<div class="flex animate-marquee items-center">
+<span class="text-6xl md:text-8xl font-black text-transparent stroke-white stroke-1 opacity-20 uppercase font-headline mx-8" style="-webkit-text-stroke: 1px #919191;">THE MOTHER AND THE BEAR</span>
+<span class="text-6xl md:text-8xl font-black text-transparent stroke-white stroke-1 opacity-20 uppercase font-headline mx-8" style="-webkit-text-stroke: 1px #919191;">ETERNO</span>
+<span class="text-6xl md:text-8xl font-black text-transparent stroke-white stroke-1 opacity-20 uppercase font-headline mx-8" style="-webkit-text-stroke: 1px #919191;">LIMPIA</span>
+<span class="text-6xl md:text-8xl font-black text-transparent stroke-white stroke-1 opacity-20 uppercase font-headline mx-8" style="-webkit-text-stroke: 1px #919191;">MARIA</span>
+</div>
+</section>
+<!-- Portfolio Grid -->
+<section class="px-6 md:px-16 py-24 bg-background">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 md:gap-x-12 md:gap-y-24">
+<!-- Card 1 -->
+<div class="group flex flex-col space-y-6">
+<div class="relative aspect-[2/3] overflow-hidden bg-surface-container">
+<img alt="Poster" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700 ease-out opacity-80 group-hover:opacity-100" data-alt="Dramatic film poster for The Mother and the Bear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOy5GI4r9OIqRk5oCezhdfEioyRxQLp3g2hOcUUWpiZvrjcecfvEP2KIuQ__87KIfKOFUd6Uu5FtBpME8ujB5jJLi4Ga616XcfraBFlEsWhKqcecvFOCiFhtFhJ-Ilxv0XJsFemQZX6yQA1xFarmT2pKf9vKPeRIaHkAbgOvt3cIdxYXOAc7z_dAXJo1D7Yv-kIqati3opGnVO0shw08DpttEzMWL_Uil2qZOP0UqI21OseavuvxEJWCdh6Nk8YTNfcRhjGK8ZdBb5"/>
+<div class="absolute top-4 left-4 font-label text-[10px] tracking-widest text-white border border-white/20 px-2 py-1 bg-black/40 backdrop-blur-sm">LARGOMETRAJE</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline text-2xl font-bold tracking-tight text-white uppercase group-hover:translate-x-2 transition-transform duration-300">The Mother and the Bear</h3>
+<div class="flex justify-between items-end pt-4 border-t border-white/10">
+<div>
+<p class="font-label text-[10px] tracking-widest text-outline uppercase mb-1">Directora</p>
+<p class="font-body text-sm text-on-surface">Elena Rodríguez</p>
+</div>
+<p class="font-label text-xs font-bold text-white">2024</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col space-y-6 lg:mt-32">
+<div class="relative aspect-[2/3] overflow-hidden bg-surface-container">
+<img alt="Poster" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700 ease-out opacity-80 group-hover:opacity-100" data-alt="High contrast black and white film frame" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR7ohU276jK5NvCvwCeVCSTlhYJrSUjR9FAIMJ9rtJfR-2mO0aaeYE_lkkusHIPUOECE5-Eh_kBXlmqLsURm6F1KYGpJ4r_lhWOwcq4A-8acvr9NLWn2KyA_lto8pZyEE0y-ScnmX7lNEfx6aDJa9g111KTbBQl4QW65iyo0EiEd4eU6_yPq41U5WurlmDpUaBkH-APxswJDSg5wZ1Zraua1XLODB9YRI5QFutR7SmoVPlBlBGlFa2xQowMFPdknFoYXGcW3I-OkpN"/>
+<div class="absolute top-4 left-4 font-label text-[10px] tracking-widest text-white border border-white/20 px-2 py-1 bg-black/40 backdrop-blur-sm">CORTOMETRAJE</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline text-2xl font-bold tracking-tight text-white uppercase group-hover:translate-x-2 transition-transform duration-300">Eterno</h3>
+<div class="flex justify-between items-end pt-4 border-t border-white/10">
+<div>
+<p class="font-label text-[10px] tracking-widest text-outline uppercase mb-1">Director</p>
+<p class="font-body text-sm text-on-surface">Marco Silva</p>
+</div>
+<p class="font-label text-xs font-bold text-white">2023</p>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col space-y-6">
+<div class="relative aspect-[2/3] overflow-hidden bg-surface-container">
+<img alt="Poster" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700 ease-out opacity-80 group-hover:opacity-100" data-alt="Abstract cinematic composition with sharp lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbGLdrYHSdcGpR5yxWp7OjDaiviYN_t9LWYaIUZWiuQBg6oZ_yS4h9Ik1II_miNW4tpQehIKzdb47GFVLDumRIgWVHnK1xIoSfeV7akjdaXJK62QM5GC-DhECA-PnshgUVrgdrJIy__Z_nHrmEEj6Udiy3vphJZPiO4TqLfo6XZhb19y-uWsBoHRshcja3yl67FLSwVKEDGiwDYaqKDNGEG8-ePUu-ihLZP8Wi5yAvRwuF2e_wEWUvmWB1qrsH1pMpEwtd9qiet59A"/>
+<div class="absolute top-4 left-4 font-label text-[10px] tracking-widest text-white border border-white/20 px-2 py-1 bg-black/40 backdrop-blur-sm">DOCUMENTAL</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline text-2xl font-bold tracking-tight text-white uppercase group-hover:translate-x-2 transition-transform duration-300">Limpia</h3>
+<div class="flex justify-between items-end pt-4 border-t border-white/10">
+<div>
+<p class="font-label text-[10px] tracking-widest text-outline uppercase mb-1">Directora</p>
+<p class="font-body text-sm text-on-surface">Sofia Loren</p>
+</div>
+<p class="font-label text-xs font-bold text-white">2023</p>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col space-y-6">
+<div class="relative aspect-[2/3] overflow-hidden bg-surface-container">
+<img alt="Poster" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700 ease-out opacity-80 group-hover:opacity-100" data-alt="Close up cinematic portrait in low light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGf5fKjheN3ktGL4PjROEcLNDN8V9d8mSPXSu7sYK7ebNwffCy4VJM6JLCBlFoHspRKs7ezp2z4ZeszH4-iG2nueYck0w-GXRVM_GZ_N82PCbr2TJ9hY2chjHK3ZwI-quVD77E12J2juFR6NSvIImxeFaeCc4o_LswhgIGQDTBBIKd4IfiCP7HVnGIHnjuNzdSNMQ3qd5405ml8s97vJ-Fz4vOGWQcRrI1Q79vCEfhKadDFHq4KIVXy4afrJEAXqygceLaaXz9tPTy"/>
+<div class="absolute top-4 left-4 font-label text-[10px] tracking-widest text-white border border-white/20 px-2 py-1 bg-black/40 backdrop-blur-sm">LARGOMETRAJE</div>
+</div>
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline text-2xl font-bold tracking-tight text-white uppercase group-hover:translate-x-2 transition-transform duration-300">Maria</h3>
+<div class="flex justify-between items-end pt-4 border-t border-white/10">
+<div>
+<p class="font-label text-[10px] tracking-widest text-outline uppercase mb-1">Director</p>
+<p class="font-body text-sm text-on-surface">Julián Bass</p>
+</div>
+<p class="font-label text-xs font-bold text-white">2024</p>
+</div>
+</div>
+</div>
+<!-- Card 5 (Asymmetric Placeholder) -->
+<div class="md:col-span-2 group flex flex-col md:flex-row gap-8 lg:mt-[-8rem]">
+<div class="relative aspect-video w-full overflow-hidden bg-surface-container">
+<img alt="Poster" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700 ease-out opacity-80 group-hover:opacity-100" data-alt="Wide cinematic shot of urban architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoIGN9fWBZQPNpulZGNcSMjYMn4aI1ehYCGhp1kt2LVNCiLSH1cHSvw-rPPcEu_-YeCeytVAZ32d1jM5KotfPvQQhPBBToKrz7j1sTJ7XcNfJuE_0fqu-XhqowD1wMW5SfPufCI4-ZEW3E6x9xcNr7uWdJ8aAhtI3uzzIaHNhbl-69eZGpHYUlE2MaFjuI5FhJ-Y621GRTfDWHnfaMXK2-kWISHuoFCSpE2kp2icbk1Vt1FjyBAqYZgEsFJhdtoQ4LDWiwsVfkNFtP"/>
+</div>
+<div class="flex flex-col justify-center space-y-4 md:w-1/3">
+<span class="font-label text-[10px] tracking-[0.3em] text-outline uppercase">Próximo Estreno</span>
+<h3 class="font-headline text-4xl font-black text-white uppercase leading-none">The Void Within</h3>
+<p class="font-body text-sm text-on-surface-variant">En fase de post-producción. Estreno invierno 2025.</p>
+<button class="w-fit px-8 py-3 bg-white text-on-primary font-label text-xs font-bold tracking-widest flicker-hover">AVANCE</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Awards Section: PREMIOS -->
+<section class="bg-surface-container-low py-32 px-6 md:px-16">
+<div class="mb-20 flex items-center gap-12">
+<h2 class="font-headline text-5xl md:text-7xl font-black text-white uppercase leading-none">Premios</h2>
+<div class="h-[1px] flex-grow bg-white/10"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-1 px-0 overflow-hidden">
+<!-- Award 1 -->
+<div class="bg-surface p-12 flex flex-col justify-between space-y-12">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-label text-[10px] tracking-widest text-outline uppercase mb-2">The Mother and the Bear</span>
+<h4 class="font-headline text-2xl font-bold text-white uppercase">Mejor Largometraje Narrativo</h4>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="workspace_premium" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="flex items-center gap-4">
+<img alt="Academy Award" class="h-12 grayscale brightness-200" data-alt="Oscar statuette icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoh1X6hK3i1iAqfgmgl2RheX9GaFiaLjHd8ghJ37ybxsNzG3RdHLWle3feB4Yg_xWf0B4TPOFYXJt9_F4GJeUv6Jy_3e4HW5akSVEuY3g1XaIMgZUwOmLc85r1JtIhx68LyIsCrsz3BNjsk_edQMhQ3Y5VwuDfH_o1fKbl0vwtHBLZsX5i5vZMbhAVNp3V6Rd-uu89EpCfAkqDPnBurankvEmiYWtb-FYn-C6b-yOEx51yqUtVXp4TZDuyiJ0mO6PazNNNBoGg-7eI"/>
+<div>
+<p class="font-label text-xs tracking-widest text-white uppercase">Premios de la Academia</p>
+<p class="font-body text-xs text-outline">Nominada 2024</p>
+</div>
+</div>
+</div>
+<!-- Award 2 -->
+<div class="bg-surface p-12 flex flex-col justify-between space-y-12">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-label text-[10px] tracking-widest text-outline uppercase mb-2">Eterno</span>
+<h4 class="font-headline text-2xl font-bold text-white uppercase">Selección Premio del Jurado</h4>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-white" data-icon="movie_filter">movie_filter</span>
+<div>
+<p class="font-label text-xs tracking-widest text-white uppercase">Festival de Cine de Cannes</p>
+<p class="font-body text-xs text-outline">Selección Oficial 2023</p>
+</div>
+</div>
+</div>
+<!-- Award 3 -->
+<div class="bg-surface p-12 flex flex-col justify-between space-y-12">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-label text-[10px] tracking-widest text-outline uppercase mb-2">Limpia</span>
+<h4 class="font-headline text-2xl font-bold text-white uppercase">Mejor Cinematografía</h4>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-white" data-icon="trophy">trophy</span>
+<div>
+<p class="font-label text-xs tracking-widest text-white uppercase">Globos de Oro</p>
+<p class="font-body text-xs text-outline">Ganadora 2023</p>
+</div>
+</div>
+</div>
+<!-- Award 4 -->
+<div class="bg-surface p-12 flex flex-col justify-between space-y-12">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-label text-[10px] tracking-widest text-outline uppercase mb-2">Maria</span>
+<h4 class="font-headline text-2xl font-bold text-white uppercase">Mejor Película Extranjera</h4>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="language" style="font-variation-settings: 'FILL' 1;">language</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-white" data-icon="military_tech">military_tech</span>
+<div>
+<p class="font-label text-xs tracking-widest text-white uppercase">Premios BAFTA</p>
+<p class="font-body text-xs text-outline">Nominada 2024</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full py-24 px-6 flex flex-col items-center space-y-12">
+<div class="flex flex-col items-center space-y-4">
+<img alt="Logo" class="h-16 grayscale brightness-200" data-alt="AYNI large logo mark" src="AYNI STUDIOS BLANCO.png"/>
+</div>
+<div class="flex flex-wrap justify-center gap-12">
+<a class="font-label text-[10px] tracking-[0.2rem] uppercase text-[#919191] hover:text-white transition-colors" href="#">Política de Privacidad</a>
+<a class="font-label text-[10px] tracking-[0.2rem] uppercase text-[#919191] hover:text-white transition-colors" href="#">Términos de Servicio</a>
+<a class="font-label text-[10px] tracking-[0.2rem] uppercase text-[#919191] hover:text-white transition-colors" href="#">Carreras</a>
+<a class="font-label text-[10px] tracking-[0.2rem] uppercase text-[#919191] hover:text-white transition-colors" href="#">Prensa</a>
+</div>
+<div class="flex flex-col items-center space-y-8 pt-12 border-t border-white/5 w-full max-w-4xl">
+<div class="flex gap-8">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-white cursor-pointer transition-colors" data-icon="play_circle">play_circle</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-white cursor-pointer transition-colors" data-icon="photo_camera">photo_camera</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-white cursor-pointer transition-colors" data-icon="alternate_email">alternate_email</span>
+</div>
+<p class="font-label text-[10px] tracking-[0.2rem] uppercase text-[#919191] text-center">
+                © 2024 AYNI. TODOS LOS DERECHOS RESERVADOS.
+            </p>
+</div>
+</footer>
+<!-- Mobile Navigation Drawer (Hidden by default) -->
+<div class="fixed inset-0 z-[60] bg-black/60 backdrop-blur-md translate-x-full transition-transform duration-500 hidden" id="drawer">
+<div class="bg-surface-container-low h-screen w-80 absolute right-0 flex flex-col p-8 space-y-8 shadow-[20px_0_40px_rgba(0,0,0,0.4)]">
+<div class="flex justify-between items-center mb-12">
+<span class="font-headline text-xl font-black text-white">AYNI</span>
+<button class="material-symbols-outlined text-white" data-icon="close" onclick="document.getElementById('drawer').classList.add('translate-x-full')">close</button>
+</div>
+<nav class="flex flex-col space-y-6">
+<a class="flex items-center gap-4 text-white font-headline text-lg font-bold uppercase tracking-widest bg-[#393939] p-4" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span> Inicio
+                </a>
+<a class="flex items-center gap-4 text-[#c6c6c6] font-headline text-lg uppercase tracking-widest hover:bg-[#1f1f1f] p-4 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="movie">movie</span> Proyectos
+                </a>
+<a class="flex items-center gap-4 text-[#c6c6c6] font-headline text-lg uppercase tracking-widest hover:bg-[#1f1f1f] p-4 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="stars">stars</span> Talentos
+                </a>
+<a class="flex items-center gap-4 text-[#c6c6c6] font-headline text-lg uppercase tracking-widest hover:bg-[#1f1f1f] p-4 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span> Contacto
+                </a>
+</nav>
+</div>
+</div>
+<script>
+        // Simple logic to toggle drawer for demo purpose
+        const menuBtn = document.querySelector('[data-icon="menu"]');
+        const drawer = document.getElementById('drawer');
+        menuBtn.addEventListener('click', () => {
+            drawer.classList.remove('hidden');
+            setTimeout(() => {
+                drawer.classList.remove('translate-x-full');
+            }, 10);
+        });
+    </script>
+</body>
+</html>
